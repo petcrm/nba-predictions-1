@@ -1,0 +1,37 @@
+version: "1.0"
+# Customize these rules for your application's specific requirements
+rules:
+  # Example: Offline-first architecture (customize or remove)
+  - id: offline-first
+    description: All features must support offline mode
+    severity: warning
+    pattern: "useOfflineQueue|syncQueue|IndexedDB"
+    enabled: false  # Set to true if your app requires offline support
+
+  # Example: Database security (customize for your database/ORM)
+  - id: database-security
+    description: Database queries must use proper security patterns
+    severity: error
+    pattern: "{{DATABASE_SECURITY_PATTERN}}"
+    enabled: false  # Customize pattern for your database
+
+  # Example: Multi-tenancy (customize or remove)
+  - id: multi-tenant
+    description: All data must be tenant-scoped
+    severity: warning
+    pattern: "{{TENANT_ID_PATTERN}}"
+    enabled: false  # Set to true if your app is multi-tenant
+
+  # Universal: Test coverage requirement
+  - id: test-coverage
+    description: All files must have corresponding test files
+    severity: error
+    pattern: "\\.(spec|test)\\.(ts|tsx|js|jsx)$"
+    enabled: true
+
+  # Universal: Type safety for APIs
+  - id: typed-apis
+    description: All API endpoints must have TypeScript types
+    severity: error
+    pattern: ": Promise<.*>|ResponseType|RequestType"
+    enabled: true

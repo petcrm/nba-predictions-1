@@ -1,0 +1,22 @@
+name: Documentation
+on:
+  push:
+    branches: [main]
+
+jobs:
+  generate-docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm run docs:generate
+      - run: npm run api:spec
+      - run: npx mintlify@latest deploy
+      
+      - name: Update GitHub Wiki
+        run: |
+          git clone https://github.com/your-org/petcrm.wiki.git
+          cp -r docs/* petcrm.wiki/
+          cd petcrm.wiki
+          git add .
+          git commit -m "Update documentation"
+          git push

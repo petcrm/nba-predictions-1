@@ -1,0 +1,4 @@
+version: '1.0'
+templatesPath: templates
+projectType: monolith
+sourceTemplate: nextjs-15-drizzle

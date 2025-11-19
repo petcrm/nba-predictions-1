@@ -1,0 +1,43 @@
+{
+    "sandbox": {
+        "enabled": true,
+        "autoAllowBashIfSandboxed": true
+    },
+    "permissions": {
+        "allow": [
+            "Bash(npm install:*)",
+            "Bash(npm audit:*)",
+            "Bash(npm list:*)",
+            "Bash(npm run test:*)",
+            "Bash(ls:*)",
+            "Bash(git diff:*)",
+            "Bash(git commit:*)",
+            "Read",
+            "Glob",
+            "Grep"
+
+        ],
+        "defaultMode": "acceptEdits",
+        "ask": [
+            "WebFetch",
+            "Read(./.env)",
+            "Read(./secrets/**)"
+        ],
+        "deny": [
+            "Read(./.env)",
+            "Read(./.env.*)",
+            "Read(./secrets/**)",
+            "Read(./config/credentials.json)",
+            "Read(./build)"
+        ]
+    },
+    "companyAnnouncements": [
+        "Welcome to petCRM!"
+    ],
+    "model": "opusplan",
+    "forceLoginMethod": "claudeai",
+    "allowedMcpServers": [],
+    "enabledPlugins": {
+"claudisms@claudisms": true
+}
+}

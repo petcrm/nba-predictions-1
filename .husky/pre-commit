@@ -1,0 +1,14 @@
+# Check documentation coverage
+npm run docs:check || {
+  echo "❌ Documentation coverage below 80%"
+  exit 1
+}
+
+# Run tests
+npm test -- --coverage || {
+  echo "❌ Test coverage below 80%"
+  exit 1
+}
+
+# Lint staged files
+npx lint-staged

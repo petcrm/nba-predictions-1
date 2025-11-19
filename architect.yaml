@@ -1,0 +1,14 @@
+version: "1.0"
+projectType: monorepo
+patterns:
+  - name: Repository Pattern
+    description: Data access through repositories
+    example: src/repositories/
+    
+  - name: Service Layer
+    description: Business logic in services
+    example: src/services/
+    
+  - name: DTO Pattern
+    description: Data transfer objects for API
+    example: src/dto/

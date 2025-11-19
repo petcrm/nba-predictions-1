@@ -1,0 +1,11 @@
+name: nestjs-endpoint
+description: NestJS API endpoint with Supabase
+variables:
+  - name: resourceName
+  - name: includeAuth
+  - name: includeOffline
+files:
+  - src/modules/{{resourceName}}/{{resourceName}}.controller.ts
+  - src/modules/{{resourceName}}/{{resourceName}}.service.ts
+  - src/modules/{{resourceName}}/{{resourceName}}.dto.ts
+  - src/modules/{{resourceName}}/{{resourceName}}.spec.ts

@@ -1,0 +1,11 @@
+name: nextjs-page
+description: Next.js page with offline support
+variables:
+  - name: pageName
+  - name: includeRealtime
+files:
+  - app/{{pageName}}/page.tsx
+  - app/{{pageName}}/layout.tsx
+  - app/{{pageName}}/loading.tsx
+  - app/{{pageName}}/error.tsx
+  - hooks/use{{pageName}}.ts

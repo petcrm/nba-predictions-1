@@ -1,0 +1,43 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "{{APP_NAME}}",
+  "colors": {
+    "primary": "{{PRIMARY_COLOR}}",
+    "light": "{{LIGHT_COLOR}}",
+    "dark": "{{DARK_COLOR}}"
+  },
+  "favicon": "/favicon.png",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get Started",
+        "pages": [
+          "docs/introduction",
+          "docs/quickstart"
+        ]
+      },
+      {
+        "group": "API Reference",
+        "pages": [
+          "api-reference/authentication"
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "api": {
+    "openapi": "api/openapi.json"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "GitHub",
+        "href": "{{GITHUB_REPO_URL}}"
+      }
+    ]
+  }
+}

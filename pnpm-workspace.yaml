@@ -1,0 +1,4 @@
+ignoredBuiltDependencies:
+  - '@compodoc/compodoc'
+  - esbuild
+  - fsevents

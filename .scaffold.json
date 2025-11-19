@@ -1,0 +1,47 @@
+{
+  "templatesDir": "templates/templates",
+  "templates": [
+    {
+      "name": "nestjs-endpoint",
+      "path": "templates/templates/nestjs-endpoint.yaml",
+      "description": "NestJS API endpoint (customize for your backend framework)",
+      "variables": [
+        {
+          "name": "resourceName",
+          "description": "Name of the resource (e.g., 'users', 'products')",
+          "required": true
+        },
+        {
+          "name": "includeAuth",
+          "description": "Include authentication middleware",
+          "type": "boolean",
+          "default": false
+        },
+        {
+          "name": "includeOffline",
+          "description": "Include offline sync support",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "name": "nextjs-page",
+      "path": "templates/templates/nextjs-page.yaml",
+      "description": "Next.js page (customize for your frontend framework)",
+      "variables": [
+        {
+          "name": "pageName",
+          "description": "Name of the page (e.g., 'dashboard', 'profile')",
+          "required": true
+        },
+        {
+          "name": "includeRealtime",
+          "description": "Include realtime subscription support",
+          "type": "boolean",
+          "default": false
+        }
+      ]
+    }
+  ]
+}
